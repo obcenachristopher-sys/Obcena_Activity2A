@@ -21,11 +21,8 @@ class PostImageWidget extends StatelessWidget {
       borderRadius: BorderRadius.circular(borderRadius.r),
       child: SizedBox(
         width: double.infinity,
-        height: height != null ? height!.h : null,
-        child: Image.asset(
-          imagePath,
-          fit: fit,
-        ),
+        height: height?.h,
+        child: Image.asset(imagePath, fit: fit),
       ),
     );
   }
