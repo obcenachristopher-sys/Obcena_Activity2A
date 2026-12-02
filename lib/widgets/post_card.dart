@@ -3,8 +3,8 @@ import 'package:material_ui/material_ui.dart';
 import 'package:obcena_mobprog/constants.dart';
 import 'package:obcena_mobprog/widgets/custom_text.dart';
 
-class NewsfeedCard extends StatefulWidget {
-  const NewsfeedCard({
+class PostCard extends StatefulWidget {
+  const PostCard({
     super.key,
     required this.userName,
     this.profileImage,
@@ -14,6 +14,7 @@ class NewsfeedCard extends StatefulWidget {
     this.numOfLikes = 0,
     this.postImage,
   });
+
   final String userName;
   final String? profileImage;
   final String? commentAvatar;
@@ -21,13 +22,15 @@ class NewsfeedCard extends StatefulWidget {
   final String date;
   final int numOfLikes;
   final String? postImage;
+
   @override
-  State<NewsfeedCard> createState() => _NewsfeedCardState();
+  State<PostCard> createState() => _PostCardState();
 }
 
-class _NewsfeedCardState extends State<NewsfeedCard> {
+class _PostCardState extends State<PostCard> {
   late int _likesCount;
   bool _isLiked = false;
+
   @override
   void initState() {
     super.initState();
@@ -35,7 +38,7 @@ class _NewsfeedCardState extends State<NewsfeedCard> {
   }
 
   @override
-  void didUpdateWidget(covariant NewsfeedCard oldWidget) {
+  void didUpdateWidget(covariant PostCard oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (oldWidget.numOfLikes != widget.numOfLikes) {
       _likesCount = widget.numOfLikes + (_isLiked ? 1 : 0);

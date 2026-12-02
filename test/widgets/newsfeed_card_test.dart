@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:obcena_mobprog/widgets/newsfeed_card.dart';
+import 'package:obcena_mobprog/widgets/post_card.dart';
 
 Widget _buildApp(int numOfLikes) {
   return ScreenUtilInit(
@@ -9,7 +9,7 @@ Widget _buildApp(int numOfLikes) {
     builder: (context, child) {
       return MaterialApp(
         home: Scaffold(
-          body: NewsfeedCard(
+          body: PostCard(
             userName: 'Steve Rogers',
             postContent: 'I can do this all day!',
             numOfLikes: numOfLikes,

@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:obcena_mobprog/constants.dart';
 import 'package:obcena_mobprog/screens/newsfeed_screen.dart';
 import 'package:obcena_mobprog/screens/notification_screen.dart';
+import 'package:obcena_mobprog/screens/profile_screen.dart';
 import 'package:obcena_mobprog/widgets/custom_text.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -53,13 +54,7 @@ class _HomeScreenState extends State<HomeScreen> {
               color: Colors.black,
             ),
           ),
-          const Center(
-            child: CustomText(
-              text: 'Profile',
-              fontSize: 18,
-              color: Colors.black,
-            ),
-          ),
+          const ProfileScreen(),
         ],
         onPageChanged: (page) {
           setState(() {
